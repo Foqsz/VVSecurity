@@ -19,6 +19,4 @@ public static class DependencyInjectionExtension
             services.AddScoped<IGenerateSecurityPassSecurity, GenerateSecurityKey>();
         }
     }
-
-
 }
