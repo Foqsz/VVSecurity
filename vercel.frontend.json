@@ -1,0 +1,17 @@
+{
+  "services": {
+    "frontend": {
+      "root": ".",
+      "runtime": "container",
+      "entrypoint": "Dockerfile.frontend"
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": {
+        "service": "frontend"
+      }
+    }
+  ]
+}
