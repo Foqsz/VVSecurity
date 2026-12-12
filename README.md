@@ -6,12 +6,10 @@ O objetivo é colocar em prática conceitos de desenvolvimento web, segurança, 
 
 ## Demonstração online
 
-- **Frontend:** [Acessar VVSecurity](https://vvsecurity-frontend.onrender.com/)
-- **Backend:** [https://vvsecurity-api.onrender.com/](https://vvsecurity-api.onrender.com/)
+- **Frontend:** [Acessar VVSecurity](https://vvsecurityy-web.vercel.app/)
+- **Backend:** [URL Backend](https://vvsecurityy.vercel.app/)
 
-O frontend e o backend são hospedados no Render como serviços independentes, utilizando Docker e HTTPS.
-
-> A hospedagem utiliza o plano gratuito do Render. Após períodos de inatividade, a primeira solicitação pode demorar mais devido à inicialização dos serviços.
+O frontend e o backend são hospedados no Vercel como serviços independentes, utilizando Docker e HTTPS.
 
 ## Funcionalidades
 
